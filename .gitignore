@@ -1,0 +1,71 @@
+# 环境配置文件
+.env
+*.env
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# Python相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
+/tmp/
+
+# 数据库文件
+*.db
+*.sqlite
+chroma-data/
+data/chromadb/
+
+# 备份文件
+*.bak
+*.backup
+*.tar.gz
+
+# IDE相关
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+.dockerenv
+.dockerinit
+
+# 其他
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

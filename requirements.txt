@@ -1,0 +1,35 @@
+# OpenClawd AGI v2.0 Dependencies
+
+# Core dependencies
+chromadb>=0.4.0
+aiofiles>=23.0.0
+numpy>=1.21.0
+asyncio-mqtt>=0.14.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Web and HTTP clients
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+
+# Image processing
+pillow>=9.0.0
+
+# PDF processing (with fallback options)
+PyPDF2>=3.0.0
+pdfplumber>=0.7.0
+PyMuPDF>=1.23.0
+
+# Large Language Model providers
+openai>=1.0.0
+dashscope>=1.0.0  # For Qwen
+anthropic>=0.5.0  # For Claude
+
+# Async utilities
+asyncio
+typing
+dataclasses
+
+# Environment management
+python-dotenv>=1.0.0
